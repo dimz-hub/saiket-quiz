@@ -23,4 +23,49 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  /* overflow-y: hidden; */
+}
+
+
+  .animated-sky {
+  /* Make it fill the whole viewport */
+   height: 100vh;
+
+  /* Visible two-tone gradient */
+  background: linear-gradient(180deg, #a0e9ff 0%, #023e8a 100%);
+
+  /* Double the vertical size so we can slide it */
+  background-size: 100% 200%;
+
+  /* Animate background position to create motion */
+  animation: move-vert 10s ease-in-out infinite;
+  overflow: hidden;
+}
+
+
+@keyframes move-vert {
+  0%   { background-position: 0% 0%;   }
+  50%  { background-position: 0% 100%; }
+  100% { background-position: 0% 0%;   }
+}
+
+
+.easy{
+   background: #073B3A;
+}
+.medium{
+   background: #F79D5C;
+}
+.hard{
+   background: #A20021;
+}
+
+.easyHead {
+  color: #073B3A;
+}
+.mediumHead {
+  color: #c55606;
+}
+.hardHead {
+  color: #4b0210;
 }
